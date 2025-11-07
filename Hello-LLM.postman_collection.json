@@ -1,0 +1,36 @@
+{
+	"info": {
+		"_postman_id": "random-uuid",
+		"name": "Hello-LLM",
+		"description": "Collection for testing the Hello-LLM API endpoints",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Generate Chat Response",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"prompt\": \"What is the capital of France?\",\n    \"model\": \"gpt-3.5-turbo\"\n}"
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/v1/chat/generate",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "8080",
+					"path": ["api", "v1", "chat", "generate"]
+				},
+				"description": "Generate a chat response using the AI model"
+			},
+			"response": []
+		}
+	]
+}
+
